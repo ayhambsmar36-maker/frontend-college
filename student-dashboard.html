@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة الطالب | نظام إدارة الكلية</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-brand">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <h2>نظام الكلية</h2>
+                <p>بوابة الطالب</p>
+            </div>
+            <ul class="sidebar-menu">
+                <li><a href="#" class="active"><i class="fas fa-home"></i> الرئيسية</a></li>
+                <li><a href="#"><i class="fas fa-book"></i> موادي</a></li>
+                <li><a href="#"><i class="fas fa-chart-line"></i> علاماتي</a></li>
+                <li><a href="#"><i class="fas fa-calendar-alt"></i> الجدول</a></li>
+                <li><a href="#"><i class="fas fa-file-invoice-dollar"></i> الدفع</a></li>
+                <li><a href="#"><i class="fas fa-cog"></i> الإعدادات</a></li>
+            </ul>
+            <div class="sidebar-footer">
+                <a href="login.html" style="display: flex; align-items: center; gap: 0.75rem; color: var(--danger); text-decoration: none; font-weight: 600; padding: 0.875rem 1.25rem;">
+                    <i class="fas fa-sign-out-alt"></i> تسجيل الخروج
+                </a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <div class="top-bar">
+                <button class="mobile-toggle" onclick="document.querySelector('.sidebar').classList.toggle('open'); document.querySelector('.sidebar-overlay').classList.toggle('active')">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <div class="top-bar-title">
+                    <h1>مرحباً، أحمد محمد 👋</h1>
+                    <p>السنة الثانية - الفصل الأول | هندسة البرمجيات</p>
+                </div>
+                <div class="user-menu">
+                    <button class="notification-btn">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-badge">3</span>
+                    </button>
+                    <div class="user-profile">
+                        <div class="user-info-text">
+                            <div class="name">أحمد محمد</div>
+                            <div class="role">طالب</div>
+                        </div>
+                        <div class="user-avatar">أم</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon blue"><i class="fas fa-book-open"></i></div>
+                    <div class="stat-info">
+                        <h4>6</h4>
+                        <p>المواد المسجلة</p>
+                        <div class="stat-change up"><i class="fas fa-arrow-up"></i> +2 هذا الفصل</div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon green"><i class="fas fa-percentage"></i></div>
+                    <div class="stat-info">
+                        <h4>78.5%</h4>
+                        <p>المعدل الفصلي</p>
+                        <div class="stat-change up"><i class="fas fa-arrow-up"></i> +5.2 عن السابق</div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon orange"><i class="fas fa-trophy"></i></div>
+                    <div class="stat-info">
+                        <h4>#15</h4>
+                        <p>الترتيب بين الزملاء</p>
+                        <div class="stat-change up"><i class="fas fa-arrow-up"></i> +3 مراكز</div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon red"><i class="fas fa-exclamation-triangle"></i></div>
+                    <div class="stat-info">
+                        <h4>2</h4>
+                        <p>مواد تحتاج اهتمام</p>
+                        <div class="stat-change down"><i class="fas fa-arrow-down"></i> راسب بمادتين</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <h3><i class="fas fa-clipboard-list"></i> علامات الفصل الحالي</h3>
+                    <span class="badge badge-primary">2025-2026</span>
+                </div>
+                <div class="card-body">
+                    <div class="table-container">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>المادة</th>
+                                    <th>الرمز</th>
+                                    <th>الساعات</th>
+                                    <th>النظري</th>
+                                    <th>العملي</th>
+                                    <th>المجموع</th>
+                                    <th>الحالة</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>البرمجة 1</strong></td>
+                                    <td>CS101</td>
+                                    <td>3</td>
+                                    <td>35/40</td>
+                                    <td>20/20</td>
+                                    <td><div class="grade-circle grade-excellent">85</div></td>
+                                    <td><span class="badge badge-success">ناجح</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>قواعد البيانات</strong></td>
+                                    <td>CS205</td>
+                                    <td>3</td>
+                                    <td>25/40</td>
+                                    <td>15/20</td>
+                                    <td><div class="grade-circle grade-pass">72</div></td>
+                                    <td><span class="badge badge-success">ناجح</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>الرياضيات 2</strong></td>
+                                    <td>MATH102</td>
+                                    <td>4</td>
+                                    <td>28/40</td>
+                                    <td>—</td>
+                                    <td><div class="grade-circle grade-pass">70</div></td>
+                                    <td><span class="badge badge-success">ناجح</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>الشبكات</strong></td>
+                                    <td>CS301</td>
+                                    <td>3</td>
+                                    <td>20/40</td>
+                                    <td>10/20</td>
+                                    <td><div class="grade-circle grade-fail">55</div></td>
+                                    <td><span class="badge badge-danger">راسب</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>اللغة الإنجليزية</strong></td>
+                                    <td>ENG101</td>
+                                    <td>2</td>
+                                    <td>30/40</td>
+                                    <td>—</td>
+                                    <td><div class="grade-circle grade-pass">75</div></td>
+                                    <td><span class="badge badge-success">ناجح</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>الفيزياء</strong></td>
+                                    <td>PHY101</td>
+                                    <td>3</td>
+                                    <td>18/40</td>
+                                    <td>8/20</td>
+                                    <td><div class="grade-circle grade-fail">52</div></td>
+                                    <td><span class="badge badge-danger">راسب</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card" style="margin-top: 1.5rem;">
+                <div class="card-header">
+                    <h3><i class="fas fa-info-circle"></i> الحالة الأكاديمية</h3>
+                </div>
+                <div class="card-body">
+                    <div class="status-grid">
+                        <div class="status-item">
+                            <div class="value" style="color: var(--warning);">منقول بمادتين</div>
+                            <div class="label">الشبكات، الفيزياء</div>
+                        </div>
+                        <div class="status-item">
+                            <div class="value" style="color: var(--success);">4/6</div>
+                            <div class="label">مواد ناجحة</div>
+                        </div>
+                        <div class="status-item">
+                            <div class="value" style="color: var(--primary);">17</div>
+                            <div class="label">ساعة معتمدة</div>
+                        </div>
+                        <div class="status-item">
+                            <div class="value" style="color: var(--info);">74.2</div>
+                            <div class="label">المعدل التراكمي</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <div class="sidebar-overlay" onclick="document.querySelector('.sidebar').classList.remove('open'); this.classList.remove('active')"></div>
+</body>
+</html>

@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة المشرف | نظام إدارة الكلية</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-brand">
+                    <i class="fas fa-user-shield"></i>
+                </div>
+                <h2>نظام الكلية</h2>
+                <p>لوحة الإدارة</p>
+            </div>
+            <ul class="sidebar-menu">
+                <li><a href="#" class="active"><i class="fas fa-home"></i> الرئيسية</a></li>
+                <li><a href="#"><i class="fas fa-users"></i> الطلاب</a></li>
+                <li><a href="#"><i class="fas fa-book"></i> المواد</a></li>
+                <li><a href="#"><i class="fas fa-edit"></i> إدخال العلامات</a></li>
+                <li><a href="#"><i class="fas fa-chart-bar"></i> الإحصائيات</a></li>
+                <li><a href="#"><i class="fas fa-file-alt"></i> التقارير</a></li>
+                <li><a href="#"><i class="fas fa-cog"></i> الإعدادات</a></li>
+            </ul>
+            <div class="sidebar-footer">
+                <a href="login.html" style="display: flex; align-items: center; gap: 0.75rem; color: var(--danger); text-decoration: none; font-weight: 600; padding: 0.875rem 1.25rem;">
+                    <i class="fas fa-sign-out-alt"></i> تسجيل الخروج
+                </a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <div class="top-bar">
+                <button class="mobile-toggle" onclick="document.querySelector('.sidebar').classList.toggle('open'); document.querySelector('.sidebar-overlay').classList.toggle('active')">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <div class="top-bar-title">
+                    <h1>لوحة التحكم</h1>
+                    <p>نظرة عامة على الأداء الأكاديمي</p>
+                </div>
+                <div class="user-menu">
+                    <button class="notification-btn">
+                        <i class="fas fa-bell"></i>
+                        <span class="notification-badge">5</span>
+                    </button>
+                    <div class="user-profile">
+                        <div class="user-info-text">
+                            <div class="name">د. خالد العلي</div>
+                            <div class="role">مشرف أكاديمي</div>
+                        </div>
+                        <div class="user-avatar">خ</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon blue"><i class="fas fa-users"></i></div>
+                    <div class="stat-info">
+                        <h4>1,245</h4>
+                        <p>إجمالي الطلاب</p>
+                        <div class="stat-change up"><i class="fas fa-arrow-up"></i> +45 هذا العام</div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon green"><i class="fas fa-check-circle"></i></div>
+                    <div class="stat-info">
+                        <h4>892</h4>
+                        <p>طلاب ناجحين</p>
+                        <div class="stat-change up"><i class="fas fa-arrow-up"></i> 71.6% نسبة النجاح</div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon orange"><i class="fas fa-exclamation-circle"></i></div>
+                    <div class="stat-info">
+                        <h4>234</h4>
+                        <p>منقولين بمواد</p>
+                        <div class="stat-change up"><i class="fas fa-arrow-up"></i> ضمن الحد المسموح</div>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon red"><i class="fas fa-times-circle"></i></div>
+                    <div class="stat-info">
+                        <h4>119</h4>
+                        <p>راسبين (حملة)</p>
+                        <div class="stat-change down"><i class="fas fa-arrow-down"></i> يحتاجون قرار استثنائي</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="quick-actions">
+                <div class="action-card">
+                    <div class="action-icon blue" style="background: linear-gradient(135deg, rgba(99, 102, 241, 0.2) 0%, rgba(99, 102, 241, 0.1) 100%); color: var(--primary-light);">
+                        <i class="fas fa-plus"></i>
+                    </div>
+                    <div class="action-info">
+                        <h4>إضافة مادة جديدة</h4>
+                        <p>تسجيل مادة للفصل الحالي</p>
+                    </div>
+                </div>
+                <div class="action-card">
+                    <div class="action-icon green" style="background: linear-gradient(135deg, rgba(16, 185, 129, 0.2) 0%, rgba(16, 185, 129, 0.1) 100%); color: var(--success);">
+                        <i class="fas fa-upload"></i>
+                    </div>
+                    <div class="action-info">
+                        <h4>رفع علامات</h4>
+                        <p>استيراد من ملف Excel</p>
+                    </div>
+                </div>
+                <div class="action-card">
+                    <div class="action-icon orange" style="background: linear-gradient(135deg, rgba(245, 158, 11, 0.2) 0%, rgba(245, 158, 11, 0.1) 100%); color: var(--warning);">
+                        <i class="fas fa-user-plus"></i>
+                    </div>
+                    <div class="action-info">
+                        <h4>تسجيل طالب</h4>
+                        <p>إضافة طالب جديد للنظام</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <h3><i class="fas fa-list"></i> قائمة الطلاب</h3>
+                    <div class="filter-group">
+                        <div class="search-box">
+                            <i class="fas fa-search"></i>
+                            <input type="text" class="form-input" placeholder="بحث عن طالب...">
+                        </div>
+                        <button class="btn btn-secondary btn-sm">
+                            <i class="fas fa-filter"></i> تصفية
+                        </button>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <div class="table-container">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>#</th>
+                                    <th>الطالب</th>
+                                    <th>الرقم الجامعي</th>
+                                    <th>السنة</th>
+                                    <th>المعدل</th>
+                                    <th>الحالة</th>
+                                    <th>الإجراءات</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>1</td>
+                                    <td>
+                                        <div style="display: flex; align-items: center; gap: 0.75rem;">
+                                            <div class="user-avatar" style="width: 36px; height: 36px; font-size: 0.8rem;">أم</div>
+                                            <div>
+                                                <div style="font-weight: 600;">أحمد محمد</div>
+                                                <div style="font-size: 0.8rem; color: var(--text-muted);">ahmed@email.com</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>20230145</td>
+                                    <td>الثانية</td>
+                                    <td><strong style="color: var(--success);">78.5</strong></td>
+                                    <td><span class="badge badge-warning">منقول بمادتين</span></td>
+                                    <td>
+                                        <button style="background: none; border: none; color: var(--primary-light); cursor: pointer; padding: 0.5rem;"><i class="fas fa-eye"></i></button>
+                                        <button style="background: none; border: none; color: var(--warning); cursor: pointer; padding: 0.5rem;"><i class="fas fa-edit"></i></button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>2</td>
+                                    <td>
+                                        <div style="display: flex; align-items: center; gap: 0.75rem;">
+                                            <div class="user-avatar" style="width: 36px; height: 36px; font-size: 0.8rem;">سع</div>
+                                            <div>
+                                                <div style="font-weight: 600;">سارة عبدالله</div>
+                                                <div style="font-size: 0.8rem; color: var(--text-muted);">sara@email.com</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>20230218</td>
+                                    <td>الثالثة</td>
+                                    <td><strong style="color: var(--success);">85.2</strong></td>
+                                    <td><span class="badge badge-success">ناجحة</span></td>
+                                    <td>
+                                        <button style="background: none; border: none; color: var(--primary-light); cursor: pointer; padding: 0.5rem;"><i class="fas fa-eye"></i></button>
+                                        <button style="background: none; border: none; color: var(--warning); cursor: pointer; padding: 0.5rem;"><i class="fas fa-edit"></i></button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>3</td>
+                                    <td>
+                                        <div style="display: flex; align-items: center; gap: 0.75rem;">
+                                            <div class="user-avatar" style="width: 36px; height: 36px; font-size: 0.8rem;">خا</div>
+                                            <div>
+                                                <div style="font-weight: 600;">خالد أحمد</div>
+                                                <div style="font-size: 0.8rem; color: var(--text-muted);">khaled@email.com</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>20210567</td>
+                                    <td>الأولى</td>
+                                    <td><strong style="color: var(--danger);">45.0</strong></td>
+                                    <td><span class="badge badge-danger">حملة (6 مواد)</span></td>
+                                    <td>
+                                        <button style="background: none; border: none; color: var(--primary-light); cursor: pointer; padding: 0.5rem;"><i class="fas fa-eye"></i></button>
+                                        <button style="background: none; border: none; color: var(--warning); cursor: pointer; padding: 0.5rem;"><i class="fas fa-edit"></i></button>
+                                        <button style="background: none; border: none; color: var(--success); cursor: pointer; padding: 0.5rem;"><i class="fas fa-gavel"></i></button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card" style="margin-top: 1.5rem;">
+                <div class="card-header">
+                    <h3><i class="fas fa-chart-pie"></i> نسبة النجاح حسب السنة</h3>
+                </div>
+                <div class="card-body">
+                    <div class="chart-bar">
+                        <div class="chart-label">الأولى</div>
+                        <div class="chart-track">
+                            <div class="chart-fill success" style="width: 92%;">92%</div>
+                        </div>
+                    </div>
+                    <div class="chart-bar">
+                        <div class="chart-label">الثانية</div>
+                        <div class="chart-track">
+                            <div class="chart-fill success" style="width: 85%;">85%</div>
+                        </div>
+                    </div>
+                    <div class="chart-bar">
+                        <div class="chart-label">الثالثة</div>
+                        <div class="chart-track">
+                            <div class="chart-fill warning" style="width: 72%;">72%</div>
+                        </div>
+                    </div>
+                    <div class="chart-bar">
+                        <div class="chart-label">الرابعة</div>
+                        <div class="chart-track">
+                            <div class="chart-fill warning" style="width: 68%;">68%</div>
+                        </div>
+                    </div>
+                    <div class="chart-bar">
+                        <div class="chart-label">الخامسة</div>
+                        <div class="chart-track">
+                            <div class="chart-fill success" style="width: 88%;">88%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <div class="sidebar-overlay" onclick="document.querySelector('.sidebar').classList.remove('open'); this.classList.remove('active')"></div>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول | نظام إدارة الكلية</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+    <div class="auth-container">
+        <div class="auth-box">
+            <div class="auth-logo">
+                <div class="auth-logo-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <h1>نظام إدارة الكلية</h1>
+                <p>تسجيل الدخول إلى حسابك الأكاديمي</p>
+            </div>
+
+            <form>
+                <div class="form-group">
+                    <label class="form-label">البريد الإلكتروني</label>
+                    <div class="search-box">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" class="form-input" placeholder="example@university.edu" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">كلمة المرور</label>
+                    <div class="search-box">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" class="form-input" placeholder="••••••••" required>
+                    </div>
+                </div>
+
+                <div class="form-group" style="display: flex; justify-content: space-between; align-items: center;">
+                    <label class="checkbox-label">
+                        <input type="checkbox"> تذكرني
+                    </label>
+                    <a href="#" style="color: var(--primary); text-decoration: none; font-size: 0.875rem; font-weight: 600;">نسيت كلمة المرور؟</a>
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    <i class="fas fa-sign-in-alt"></i>
+                    تسجيل الدخول
+                </button>
+            </form>
+
+            <div class="auth-footer">
+                ليس لديك حساب؟ <a href="register.html">إنشاء حساب جديد</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
